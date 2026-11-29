@@ -48,20 +48,27 @@ me.say_hi()
 
 ## 💼 Experience
 
-### 🧪 QA Automation (Primary Focus)
+### QA Automation & Open Source
 
-UI, API & integration test automation with Python, Pytest and Playwright.
+Contributing automated tests and bug fixes to open-source projects, covering browser workflows, API behavior, and data persistence.
 
-**Open Source Contributions:**
+#### InvenTree — Inventory Management
 
-* **[InvenTree](https://github.com/inventree/InvenTree/pull/13260)** — API test for import row validation and correction.
-* **[django-helpdesk](https://github.com/django-helpdesk/django-helpdesk/pull/1499)** — Playwright E2E tests for public ticket creation.
-* **[django-helpdesk](https://github.com/django-helpdesk/django-helpdesk/pull/1517)** — Playwright E2E tests for staff public replies.
-* **[NearBeach](https://github.com/nearbeach/NearBeach/pull/929)** — Playwright E2E test for project creation.
+- **Identified and fixed a CSV import bug** that left rejected rows with an incorrect validation status and missing error details. Added an API regression test to prevent recurrence. [PR #13406](https://github.com/inventree/InvenTree/pull/13406)
+- Added API coverage for import row validation and correction. [PR #13260](https://github.com/inventree/InvenTree/pull/13260)
 
-### 🐍 Python Development (Background)
+#### django-helpdesk — Support Ticket Management
 
-2 years of experience in Python web development.
+- Added **four Playwright E2E scenarios** for public ticket creation, covering attachments, priority, due dates, and validation. [PR #1499](https://github.com/django-helpdesk/django-helpdesk/pull/1499)
+- Added Playwright E2E coverage for staff public replies, verifying that customers can read responses after reloading in a separate browser session. [PR #1517](https://github.com/django-helpdesk/django-helpdesk/pull/1517)
+
+#### NearBeach — Project Management
+
+- Added a Playwright E2E test for the project creation workflow. [PR #929](https://github.com/nearbeach/NearBeach/pull/929)
+
+### Python Development
+
+Two years of experience in Python web development, providing a foundation for backend testing, debugging, and understanding application architecture.
 
 
 ## 🛠️ Tech Stack
