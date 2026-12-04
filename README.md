@@ -62,6 +62,7 @@ UI, API & integration test automation with Python, Pytest and Playwright.
 
 - Added **four Playwright E2E scenarios** for public ticket creation, covering attachments, priority, due dates, and validation. [PR #1499](https://github.com/django-helpdesk/django-helpdesk/pull/1499)
 - Added Playwright E2E coverage for staff public replies, verifying customer visibility after reloading in a separate browser session. [PR #1517](https://github.com/django-helpdesk/django-helpdesk/pull/1517)
+- Added Playwright E2E coverage for private staff replies, ensuring they remain hidden from customers even after reloading the ticket page. [PR #1555](https://github.com/django-helpdesk/django-helpdesk/pull/1555)
 
 #### 🏖️ NearBeach — Project Management
 
